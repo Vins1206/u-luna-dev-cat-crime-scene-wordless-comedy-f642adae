@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+kit/
+kit.zip
+transcripts.tar.gz
